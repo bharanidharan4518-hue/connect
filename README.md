@@ -31,6 +31,14 @@ The generated APK is at
 `apk/CONNECT.apk` is a debug-signed build for direct installation, not a
 production Play Store release.
 
+## Web preview
+
+Build the browser version with `flutter build web --release` from `Source-Code/`.
+The generated static site is in `Source-Code/build/web`. For Vercel, use
+`Source-Code` as the root directory, choose the Other framework preset, set the
+build command to `echo Using checked-in Flutter web build`, and set the output
+directory to `build/web`.
+
 ## Data and account scope
 
 Accounts, password hashes, profiles, listings, photos, enquiries and
