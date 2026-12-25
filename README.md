@@ -37,7 +37,8 @@ Build the browser version with `flutter build web --release` from `Source-Code/`
 The generated static site is in `Source-Code/build/web`. For Vercel, use
 `Source-Code` as the root directory, choose the Other framework preset, set the
 build command to `echo Using checked-in Flutter web build`, and set the output
-directory to `build/web`.
+directory to `build/web`. The generated files are committed for static hosting;
+rebuild and commit them again after changing the app.
 
 ## Data and account scope
 
